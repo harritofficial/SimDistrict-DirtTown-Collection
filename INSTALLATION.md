@@ -37,7 +37,7 @@ The countdown is the waiting time before the free download begins, not the total
 
    `dt_chainload_version.dll`
 
-7. Move the renamed DLL into the Dirt Town installation folder opened in Step 1, directly beside `dirttown.exe`. To move it, use **Ctrl+X**, then **Ctrl+V** in the game folder.
+7. Move the renamed DLL into the Dirt Town installation folder opened in Step 1, directly beside `dirttown.exe`. To move it, use **Ctrl+X**, then **Ctrl+V** in the game folder. Leave any existing `version.dll` in the game folder untouched. Only rename the newly downloaded DLL.
 
 If Windows hides file extensions, enable **View → Show → File name extensions** first. Make sure the final filename is not `dt_chainload_version.dll.dll`.
 
@@ -143,7 +143,7 @@ The `suppress_trust_warning = true` setting is SimDistrict's choice to suppress 
 
 Applying the installation may have changed the previously prepared chainload DLL. Check the files in the main Dirt Town folder.
 
-- `version.dll` — the Universal Mod Loader native host. **Do not replace it with the DLL from Nexus mod 87.**
+- `version.dll` — leave the existing file in the game folder unchanged. Do not rename or overwrite it manually.
 - `dt_chainload_version.dll` — the renamed original Dirt Town Mod Loader file from Step 3.
 
 If `dt_chainload_version.dll` is missing or no longer matches the intended version, copy the original renamed file from Downloads again. If it is no longer there, extract `version.dll` from the ZIP downloaded in Step 2 and rename it as described in Step 3. Back up the existing file before replacing it.
@@ -174,7 +174,7 @@ Any existing `dt_chainload_community-modloader.dll` may remain, but is disabled 
 
 Multiplayer Optimizations can increase the co-op limit to 16 players. Sessions with 9–16 players are experimental. The host and other players should use the same game build and matching versions of the required mods. Core Optimizations 0.5.0 and newer already includes Tow-Chain Optimization; do not install the standalone optimization alongside it.
 
-The optimization mods reduce CPU and GPU overhead. Actual performance depends on hardware, game build, world and mods. There is no confirmed guarantee that this setup supports more than 200 vehicles simultaneously on one site.
+The optimization mods reduce CPU and GPU overhead. Actual performance depends on hardware, game build, world and mods. With the complete SimDistrict mod collection installed, you can place 200 vehicles or more in your world, as confirmed by the collection maintainer in their own setup. This requires the full collection, not just the two optimization mods.
 
 Good luck and enjoy the SimDistrict mod collection!
 

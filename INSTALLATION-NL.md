@@ -37,7 +37,7 @@ De vijf seconden zijn de wachttijd voordat de gratis download begint, niet de to
 
    `dt_chainload_version.dll`
 
-7. Verplaats het hernoemde DLL-bestand naar de Dirt Town-installatiemap die je bij stap 1 hebt geopend. Gebruik hiervoor **Ctrl+X** en vervolgens **Ctrl+V** in de gamemap.
+7. Verplaats het hernoemde DLL-bestand naar de Dirt Town-installatiemap die je bij stap 1 hebt geopend. Gebruik hiervoor **Ctrl+X** en vervolgens **Ctrl+V** in de gamemap. Laat een eventueel bestaand `version.dll`-bestand in de gamemap ongemoeid. Hernoem uitsluitend het nieuw gedownloade DLL-bestand.
 
 Als Windows bestandsextensies verbergt, schakel deze eerst in via **Beeld (View) → Weergeven (Show) → Bestandsnaamextensies (File name extensions)**. Controleer dat de bestandsnaam niet per ongeluk `dt_chainload_version.dll.dll` wordt.
 
@@ -143,7 +143,7 @@ De instelling `suppress_trust_warning = true` is de keuze van SimDistrict om de 
 
 Door het toepassen van de installatie kan de eerder voorbereide chainload-DLL gewijzigd zijn. Controleer daarom de bestanden in de hoofdmap van Dirt Town.
 
-- `version.dll` — de native host van Universal Mod Loader. **Niet vervangen door de DLL van Nexus-mod 87.**
+- `version.dll` — laat het bestaande bestand in de gamemap ongemoeid. Hernoem of overschrijf dit bestand niet handmatig.
 - `dt_chainload_version.dll` — het hernoemde oorspronkelijke bestand uit Dirt Town Mod Loader (stap 3).
 
 Als `dt_chainload_version.dll` ontbreekt of niet meer overeenkomt met de bedoelde versie, kopieer dan het originele, hernoemde bestand opnieuw vanuit Downloads. Als je het daar niet meer hebt, haal `version.dll` opnieuw uit het ZIP-bestand van stap 2 en hernoem het zoals in stap 3. Maak voor het vervangen een reservekopie van het bestaande bestand.
@@ -174,7 +174,7 @@ De eventuele `dt_chainload_community-modloader.dll` mag aanwezig blijven, maar i
 
 Met Multiplayer Optimizations kan de co-op-limiet oplopen tot 16 spelers. Sessies met 9–16 spelers zijn experimenteel. Gebruik dezelfde gamebuild en overeenkomende versies van de vereiste mods op de host en bij de andere spelers. Core Optimizations vanaf 0.5.0 bevat al Tow-Chain Optimization; installeer deze losse optimalisatie niet daarnaast.
 
-De optimalisaties verminderen de belasting van de CPU en GPU. De werkelijke prestaties zijn afhankelijk van hardware, gamebuild, wereld en mods. Er is geen bevestigde garantie dat deze installatie meer dan 200 voertuigen tegelijk op één terrein ondersteunt.
+De optimalisaties verminderen de belasting van de CPU en GPU. De werkelijke prestaties zijn afhankelijk van hardware, gamebuild, wereld en mods. Wanneer je de volledige SimDistrict-modcollectie hebt geïnstalleerd, kun je 200 of meer voertuigen in je wereld plaatsen. Dit is door de beheerder van de collectie bevestigd in zijn eigen installatie. Hiervoor is de volledige collectie nodig, niet alleen de twee optimalisatiemods.
 
 Veel succes en plezier met de SimDistrict-modcollectie!
 
