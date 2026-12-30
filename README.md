@@ -15,7 +15,8 @@ This repository is intended to provide a central reference for the mods used by 
 
 - [Nexus Mods](NEXUS-MODS.md)
 - [Steam Workshop Mods](STEAM-MODS.md)
-- [Installation Guide](INSTALLATION.md)
+- [Installation Guide (English)](INSTALLATION.md)
+- [Installatiehandleiding (Nederlands)](INSTALLATION-NL.md)
 - [Changelog](CHANGELOG.md)
 
 The complete mod inventory and tested versions are still being verified.
