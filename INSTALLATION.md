@@ -205,7 +205,14 @@ Would you rather work on large construction projects without constantly worrying
 
 9. Save the file with **Ctrl+S** and restart Dirt Town.
 
-This example sets your balance to $100,000,000. Do not use thousands separators. Use a period for decimals.
+This example sets your balance to $100,000,000.
+
+**Important: never use commas in the `credits` value.** Write numbers without thousands separators, and use a period (`.`) for decimals.
+
+- Correct: `credits = 273492.82`
+- Incorrect: `credits = 273492,82`
+- Incorrect: `credits = 273.492,82`
+- Incorrect: `credits = 273,492.82`
 
 **Note:** this changes your existing player-profile balance, not just the balance of a single playable world. Use it at your own discretion for personal sandbox gameplay. In multiplayer, respect the agreements you have with other players.
 

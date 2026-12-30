@@ -205,7 +205,14 @@ Wil je grote bouwprojecten uitvoeren zonder je voortdurend zorgen te maken over 
 
 9. Sla het bestand op met **Ctrl+S** en start Dirt Town opnieuw.
 
-Dit voorbeeld stelt het saldo in op $100.000.000. Gebruik geen duizendtalscheidingstekens. Voor decimalen gebruik je een punt.
+Dit voorbeeld stelt het saldo in op $100.000.000.
+
+**Belangrijk: gebruik nooit komma's in de waarde van `credits`.** Schrijf bedragen zonder duizendtalscheidingstekens en gebruik een punt (`.`) als decimaalteken.
+
+- Correct: `credits = 273492.82`
+- Onjuist: `credits = 273492,82`
+- Onjuist: `credits = 273.492,82`
+- Onjuist: `credits = 273,492.82`
 
 **Let op:** dit wijzigt het bestaande saldo van je spelersprofiel, niet alleen dat van één speelwereld. Gebruik dit naar eigen voorkeur voor je eigen sandboxgameplay. Houd bij multiplayer rekening met de afspraken met andere spelers.
 
