@@ -60,6 +60,31 @@ Dirt Town/
 
 **Important:** The renamed DLL is prepared for the chainload setup used by SimDistrict. It is not a complete standalone loader installation. Do not start the game yet. If a DLL with the same name already exists, back it up before replacing it.
 
+### Step 4 – Download and extract Universal Mod Loader
+
+1. Open the [Universal Mod Loader page on Nexus Mods](https://www.nexusmods.com/dirttown/mods/77).
+2. Open **Files**, select the compatible full Universal Mod Loader package (not the runtime-only package), and choose **Manual download**.
+3. Download the ZIP archive using **Slow Download** or **Fast Download**, as explained in Step 2.
+4. Return to the Dirt Town installation folder opened in Step 1.
+5. Right-click an empty area in File Explorer and choose **New → Folder**. Name the folder exactly:
+
+   `Universal Mod Loader`
+
+6. Locate the downloaded ZIP archive and right-click it. Choose **Extract All...**.
+7. Select the newly created `Universal Mod Loader` folder as the extraction destination and click **Extract**. Extract the archive contents, rather than copying the unopened ZIP into that folder.
+
+Your installation folder should now look like this:
+
+```text
+Dirt Town/
+├── dirttown.exe
+├── dt_chainload_version.dll
+└── Universal Mod Loader/
+    └── (extracted files)
+```
+
+The game remains closed until the remaining installation steps are complete.
+
 ---
 
 ## Nederlands
@@ -111,11 +136,37 @@ Dirt Town/
 
 **Belangrijk:** Het hernoemde DLL-bestand is voorbereid voor de chainload-installatie van SimDistrict. Dit is nog geen volledige, zelfstandig werkende modloaderinstallatie. Start het spel nog niet. Maak eerst een reservekopie als er al een DLL met dezelfde naam bestaat.
 
+### Stap 4 – Universal Mod Loader downloaden en uitpakken
+
+1. Open de [Universal Mod Loader-pagina op Nexus Mods](https://www.nexusmods.com/dirttown/mods/77).
+2. Ga naar **Bestanden (Files)**, kies het volledige Universal Mod Loader-pakket dat bij jouw gameversie past (niet de runtime-onlyversie) en klik op **Handmatig downloaden (Manual download)**.
+3. Download het ZIP-bestand via **Slow Download** of **Fast Download**, zoals beschreven in stap 2.
+4. Ga terug naar de Dirt Town-installatiemap die je bij stap 1 hebt geopend.
+5. Klik met de rechtermuisknop op een lege plek in Windows Verkenner en kies **Nieuw → Map (New → Folder)**. Geef de map exact deze naam:
+
+   `Universal Mod Loader`
+
+6. Zoek het gedownloade ZIP-bestand, klik erop met de rechtermuisknop en kies **Alles uitpakken... (Extract All...)**.
+7. Selecteer de zojuist aangemaakte map `Universal Mod Loader` als bestemming en klik op **Uitpakken (Extract)**. Pak de inhoud van het ZIP-bestand uit; kopieer niet alleen het ZIP-bestand zelf naar deze map.
+
+Je installatiemap ziet er nu als volgt uit:
+
+```text
+Dirt Town/
+├── dirttown.exe
+├── dt_chainload_version.dll
+└── Universal Mod Loader/
+    └── (uitgepakte bestanden)
+```
+
+Laat het spel gesloten totdat de overige installatiestappen zijn voltooid.
+
 ---
 
 ## References / Bronnen
 
 - [Dirt Town Mod Loader – original Nexus page](https://www.nexusmods.com/dirttown/mods/87)
+- [Universal Mod Loader – original Nexus page](https://www.nexusmods.com/dirttown/mods/77)
 - [Universal / Native Mod Loader – chainloading documentation](https://github.com/RaresKeY/dirt-town-mods#chainloading-other-versiondll-modloaders--mods)
 
 ## Steam Workshop
