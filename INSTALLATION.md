@@ -2,7 +2,7 @@
 
 [Back to overview](README.md) · [Nexus Mods](NEXUS-MODS.md) · [Nederlandse handleiding](INSTALLATION-NL.md)
 
-This guide describes the SimDistrict manual installation on Windows, without Vortex. It is being written step by step.
+This guide describes the SimDistrict manual installation on Windows, without Vortex.
 
 ## Step 1 – Open the Dirt Town installation folder
 
@@ -115,6 +115,68 @@ The example also lists a previously imported **Community Mod Loader**. The numbe
 For multiplayer, the host and other players should use the same game build and matching compatible versions of the optimization mods. Support for 9–16 players is experimental.
 
 Keep the game closed until the remaining installation steps are complete.
+
+## Step 8 – Configure chainloading
+
+1. Close Universal Mod Loader. The desktop program does not need to remain open while playing. Keep Dirt Town closed for now.
+2. From the `Universal Mod Loader` folder, go up one level to the main Dirt Town installation folder.
+3. Locate `dt_mods.toml`. If Windows hides file extensions, it may appear as `dt_mods` with the file type **TOML Source File**.
+4. Make a backup of this file. Right-click the original and choose **Open with → Notepad**.
+5. Edit the existing `[chainload]` and `[ui]` sections so that they contain the following settings:
+
+```toml
+[chainload]
+"dt_chainload_community-modloader.dll" = false
+"dt_chainload_version.dll" = true
+
+[ui]
+suppress_trust_warning = true
+```
+
+Preserve other sections and any other settings you want to keep. Do not create duplicate `[chainload]` or `[ui]` sections. In this SimDistrict configuration, only one copy of the same Dirt Town Mod Loader should be active.
+
+The `suppress_trust_warning = true` setting is SimDistrict's choice to suppress the trust warning. Use it only with the trusted, verified DLLs in this setup; it is not a security check. Omit the setting or use `false` if you want to retain the warning. Support for this particular UI setting may vary between loader versions.
+
+6. Press **Ctrl+S** to save the file, then close Notepad. Ensure the extension is still `.toml`, not `.txt`.
+
+### Verify the DLL files
+
+Applying the installation may have changed the previously prepared chainload DLL. Check the files in the main Dirt Town folder.
+
+- `version.dll` — the Universal Mod Loader native host. **Do not replace it with the DLL from Nexus mod 87.**
+- `dt_chainload_version.dll` — the renamed original Dirt Town Mod Loader file from Step 3.
+
+If `dt_chainload_version.dll` is missing or no longer matches the intended version, copy the original renamed file from Downloads again. If it is no longer there, extract `version.dll` from the ZIP downloaded in Step 2 and rename it as described in Step 3. Back up the existing file before replacing it.
+
+The main game folder should now contain at least the following relevant files:
+
+```text
+Dirt Town/
+├── dirttown.exe
+├── version.dll
+├── dt_chainload_version.dll
+├── dt_mods.toml
+└── Universal Mod Loader/
+```
+
+Any existing `dt_chainload_community-modloader.dll` may remain, but is disabled in this configuration. If you use **Apply to Steam** again later, recheck the configuration and DLL files.
+
+## Step 9 – Final checks and install the remaining mods
+
+1. Start Dirt Town through Steam and verify that the mod loaders are active on the title screen. Check Core Optimizations and Multiplayer Optimizations in **UNIVERSAL MODS** (or **MODS** on older builds). The presence of files alone does not confirm that a mod is running.
+2. If you encounter problems, check `dt_mod_loader.log` in the game root and, if present, `mods/modloader.log`. Resolve errors before continuing. Core Optimizations requires a CPU with AVX2 support.
+3. Preferably test both loaders and the optimization mods in a separate save first. Back up existing saves before adding more mods.
+4. Close the game and visit the [Nexus Mods list](NEXUS-MODS.md) to download the remaining SimDistrict mods. Follow each author's installation instructions and check the supported game version and dependencies. Not every mod uses the same installation method.
+5. For Steam Workshop mods, see the [Steam Mods list](STEAM-MODS.md).
+6. Restart Dirt Town and check that the additional mods load without errors.
+
+### Multiplayer and performance
+
+Multiplayer Optimizations can increase the co-op limit to 16 players. Sessions with 9–16 players are experimental. The host and other players should use the same game build and matching versions of the required mods. Core Optimizations 0.5.0 and newer already includes Tow-Chain Optimization; do not install the standalone optimization alongside it.
+
+The optimization mods reduce CPU and GPU overhead. Actual performance depends on hardware, game build, world and mods. There is no confirmed guarantee that this setup supports more than 200 vehicles simultaneously on one site.
+
+Good luck and enjoy the SimDistrict mod collection!
 
 ---
 

@@ -2,7 +2,7 @@
 
 [Terug naar overzicht](README.md) · [Nexus Mods](NEXUS-MODS.md) · [English guide](INSTALLATION.md)
 
-Deze handleiding beschrijft de handmatige installatie van SimDistrict op Windows, zonder Vortex. De handleiding wordt stap voor stap aangevuld.
+Deze handleiding beschrijft de handmatige installatie van SimDistrict op Windows, zonder Vortex.
 
 ## Stap 1 – Open de installatiemap van Dirt Town
 
@@ -115,6 +115,68 @@ In het voorbeeld staat ook een eerder geïmporteerde **Community Mod Loader** in
 Voor multiplayer moeten de host en de andere spelers dezelfde gamebuild en compatibele, overeenkomende versies van de optimalisatiemods gebruiken. Ondersteuning voor 9–16 spelers is experimenteel.
 
 Laat het spel gesloten totdat de overige installatiestappen zijn voltooid.
+
+## Stap 8 – Chainload-configuratie aanpassen
+
+1. Sluit Universal Mod Loader af. Het programma hoeft niet geopend te blijven tijdens het spelen. Laat Dirt Town vooralsnog gesloten.
+2. Ga vanuit de map `Universal Mod Loader` één map omhoog naar de hoofdmap van Dirt Town.
+3. Zoek het bestand `dt_mods.toml`. Als Windows bestandsextensies verbergt, zie je mogelijk alleen `dt_mods` met als bestandstype **TOML Source File**.
+4. Maak een reservekopie van dit bestand. Klik vervolgens met de rechtermuisknop op het origineel en kies **Openen met (Open with) → Kladblok (Notepad)**.
+5. Pas de bestaande secties `[chainload]` en `[ui]` aan zodat de volgende instellingen erin staan:
+
+```toml
+[chainload]
+"dt_chainload_community-modloader.dll" = false
+"dt_chainload_version.dll" = true
+
+[ui]
+suppress_trust_warning = true
+```
+
+Laat andere secties en eventuele andere gewenste instellingen intact. Voeg geen tweede `[chainload]`- of `[ui]`-sectie toe. Voor deze SimDistrict-configuratie mag slechts één kopie van dezelfde Dirt Town Mod Loader actief zijn.
+
+De instelling `suppress_trust_warning = true` is de keuze van SimDistrict om de trustwaarschuwing te onderdrukken. Gebruik deze uitsluitend voor de vertrouwde, gecontroleerde DLL's in deze installatie; dit is geen veiligheidscontrole. Laat de instelling weg of gebruik `false` als je de waarschuwing wilt behouden. De precieze ondersteuning van deze UI-instelling kan per loaderversie verschillen.
+
+6. Druk op **Ctrl+S** om het bestand op te slaan. Sluit Kladblok af. Controleer dat de extensie `.toml` is gebleven en niet `.txt` is geworden.
+
+### Controleer de DLL-bestanden
+
+Door het toepassen van de installatie kan de eerder voorbereide chainload-DLL gewijzigd zijn. Controleer daarom de bestanden in de hoofdmap van Dirt Town.
+
+- `version.dll` — de native host van Universal Mod Loader. **Niet vervangen door de DLL van Nexus-mod 87.**
+- `dt_chainload_version.dll` — het hernoemde oorspronkelijke bestand uit Dirt Town Mod Loader (stap 3).
+
+Als `dt_chainload_version.dll` ontbreekt of niet meer overeenkomt met de bedoelde versie, kopieer dan het originele, hernoemde bestand opnieuw vanuit Downloads. Als je het daar niet meer hebt, haal `version.dll` opnieuw uit het ZIP-bestand van stap 2 en hernoem het zoals in stap 3. Maak voor het vervangen een reservekopie van het bestaande bestand.
+
+De hoofdmap bevat nu minimaal de volgende relevante bestanden:
+
+```text
+Dirt Town/
+├── dirttown.exe
+├── version.dll
+├── dt_chainload_version.dll
+├── dt_mods.toml
+└── Universal Mod Loader/
+```
+
+De eventuele `dt_chainload_community-modloader.dll` mag aanwezig blijven, maar is in deze configuratie uitgeschakeld. Als je later opnieuw **Apply to Steam** gebruikt, controleer dan opnieuw de configuratie en de DLL-bestanden.
+
+## Stap 9 – Eindcontrole en overige mods installeren
+
+1. Start Dirt Town via Steam en controleer in het hoofdmenu of de modloaders actief zijn. Controleer ook Core Optimizations en Multiplayer Optimizations in **UNIVERSAL MODS** (of **MODS** op oudere builds). De aanwezigheid van bestanden alleen is geen bewijs dat een mod draait.
+2. Controleer bij problemen `dt_mod_loader.log` in de hoofdmap en, indien aanwezig, `mods/modloader.log`. Los fouten op voordat je verdergaat. Core Optimizations vereist een processor met AVX2-ondersteuning.
+3. Test bij voorkeur eerst in een aparte savegame of beide loaders en de optimalisaties werken. Maak een reservekopie van bestaande saves voordat je extra mods installeert.
+4. Sluit het spel af en ga naar de [Nexus Mods-lijst](NEXUS-MODS.md) om de overige SimDistrict-mods te downloaden. Volg per mod de installatie-instructies en controleer de vereiste gameversie en afhankelijkheden. Niet iedere mod gebruikt dezelfde installatiemethode.
+5. Voor Steam Workshop-mods gebruik je de [Steam Mods-lijst](STEAM-MODS.md).
+6. Start het spel opnieuw en controleer of de toegevoegde mods zonder fouten worden geladen.
+
+### Multiplayer en prestaties
+
+Met Multiplayer Optimizations kan de co-op-limiet oplopen tot 16 spelers. Sessies met 9–16 spelers zijn experimenteel. Gebruik dezelfde gamebuild en overeenkomende versies van de vereiste mods op de host en bij de andere spelers. Core Optimizations vanaf 0.5.0 bevat al Tow-Chain Optimization; installeer deze losse optimalisatie niet daarnaast.
+
+De optimalisaties verminderen de belasting van de CPU en GPU. De werkelijke prestaties zijn afhankelijk van hardware, gamebuild, wereld en mods. Er is geen bevestigde garantie dat deze installatie meer dan 200 voertuigen tegelijk op één terrein ondersteunt.
+
+Veel succes en plezier met de SimDistrict-modcollectie!
 
 ---
 
