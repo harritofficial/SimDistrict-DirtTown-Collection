@@ -13,7 +13,12 @@ This repository is intended to provide a central reference for the mods used by 
 
 ## Mod lists and installation guides
 
-Individual mod links, installation instructions and compatibility notes will be added as the collection is documented.
+- [Nexus Mods](NEXUS-MODS.md)
+- [Steam Workshop Mods](STEAM-MODS.md)
+- [Installation Guide](INSTALLATION.md)
+- [Changelog](CHANGELOG.md)
+
+The complete mod inventory and tested versions are still being verified.
 
 ## Credits and distribution
 
