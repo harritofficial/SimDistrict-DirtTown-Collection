@@ -76,6 +76,46 @@ Dirt Town/
 
 The game remains closed until the remaining installation steps are complete.
 
+## Step 5 – Download the two optimization mods
+
+Download both mods directly from Nexus Mods:
+
+- [Dirt Town Core Optimizations](https://www.nexusmods.com/dirttown/mods/96)
+- [Dirt Town Multiplayer Optimizations & 16-player Co-op](https://www.nexusmods.com/dirttown/mods/97)
+
+1. Open the **Files** tab on each page.
+2. Select the release compatible with your game version and choose **Manual download**.
+3. Save both ZIP archives in your **Downloads** folder.
+
+**Important:** Leave both ZIP archives intact in Downloads. Do not extract them or move them into the `mods` folder. Universal Mod Loader imports these packages directly.
+
+## Step 6 – Start Universal Mod Loader and import the mods
+
+1. Open the Dirt Town installation folder in Windows File Explorer.
+2. Open the `Universal Mod Loader` folder created in Step 4.
+3. Double-click **Start Loader** (the launcher file).
+4. If Windows displays an **Open File – Security Warning**, check that the file came from the original Nexus package downloaded in Step 4. Click **Run** if you trust the source. Do not disable your security software.
+5. In the lower-left corner of the program, click **Import Mod / Pack...**.
+6. Navigate to Downloads, select the **Dirt Town Core Optimizations** ZIP archive, and click **Open**.
+7. Click **Import Mod / Pack...** again and select the **Dirt Town Multiplayer Optimizations** ZIP archive.
+8. Check that both mods are listed and enabled in the mod list on the left.
+
+## Step 7 – Apply the installation to Steam
+
+1. Under **Steam installation**, check that **Steam game** points to your Dirt Town installation folder. Use **Browse** if you need to select the correct folder.
+2. Click **Apply to Steam** in the lower-right corner. Importing the mods alone is not enough.
+3. Wait for the process to finish and review **Status** and the **Deployment Log**.
+
+The status may differ depending on your game version. The screenshot below shows an example of the SimDistrict installation, including `Host installed` and `dt_chainload_version.dll · Preserved · Configured`. The message `Runtime activation unverified` means activation in the running game has not yet been confirmed. If your build number differs, check compatibility on the original mod pages before proceeding. Do not force installation on an unsupported build.
+
+![Universal Mod Loader example after importing and applying the mods](images/universal-mod-loader.webp)
+
+The example also lists a previously imported **Community Mod Loader**. The number of entries and version numbers may therefore differ from your installation. Do not reimport the mod loader simply to match the number of entries.
+
+For multiplayer, the host and other players should use the same game build and matching compatible versions of the optimization mods. Support for 9–16 players is experimental.
+
+Keep the game closed until the remaining installation steps are complete.
+
 ---
 
 ## References
@@ -83,6 +123,8 @@ The game remains closed until the remaining installation steps are complete.
 - [Dirt Town Mod Loader – original Nexus page](https://www.nexusmods.com/dirttown/mods/87)
 - [Universal Mod Loader – original Nexus page](https://www.nexusmods.com/dirttown/mods/77)
 - [Universal / Native Mod Loader – chainloading documentation](https://github.com/RaresKeY/dirt-town-mods#chainloading-other-versiondll-modloaders--mods)
+- [Dirt Town Core Optimizations](https://www.nexusmods.com/dirttown/mods/96)
+- [Dirt Town Multiplayer Optimizations](https://www.nexusmods.com/dirttown/mods/97)
 
 ## Steam Workshop
 

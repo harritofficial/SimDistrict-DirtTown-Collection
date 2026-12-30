@@ -76,6 +76,46 @@ Dirt Town/
 
 Laat het spel gesloten totdat de overige installatiestappen zijn voltooid.
 
+## Stap 5 – Download de twee optimalisatiemods
+
+Download beide mods rechtstreeks via Nexus Mods:
+
+- [Dirt Town Core Optimizations](https://www.nexusmods.com/dirttown/mods/96)
+- [Dirt Town Multiplayer Optimizations & 16-player Co-op](https://www.nexusmods.com/dirttown/mods/97)
+
+1. Ga op beide pagina's naar **Bestanden (Files)**.
+2. Kies de versie die geschikt is voor jouw gameversie en klik op **Handmatig downloaden (Manual download)**.
+3. Sla beide ZIP-bestanden op in je map **Downloads**.
+
+**Belangrijk:** Laat beide ZIP-bestanden intact in de map Downloads staan. Pak ze niet uit en verplaats ze niet naar de map `mods`. Universal Mod Loader importeert deze pakketten rechtstreeks.
+
+## Stap 6 – Start Universal Mod Loader en importeer de mods
+
+1. Open in Windows Verkenner de Dirt Town-installatiemap.
+2. Open de map `Universal Mod Loader` die je bij stap 4 hebt aangemaakt.
+3. Dubbelklik op **Start Loader** (de opstartfile).
+4. Verschijnt de Windows-melding **Open File – Security Warning (Bestand openen – Beveiligingswaarschuwing)**? Controleer of je het bestand uit het oorspronkelijke Nexus-pakket van stap 4 hebt gehaald. Klik dan, als je de bron vertrouwt, op **Uitvoeren (Run)**. Schakel je beveiligingssoftware niet uit.
+5. Linksonder in het geopende programma klik je op **Import Mod / Pack...**.
+6. Ga naar je map Downloads, selecteer het ZIP-bestand van **Dirt Town Core Optimizations** en klik op **Openen (Open)**.
+7. Klik opnieuw op **Import Mod / Pack...** en selecteer het ZIP-bestand van **Dirt Town Multiplayer Optimizations**.
+8. Controleer in de modlijst links of beide mods zijn geïmporteerd en aangevinkt.
+
+## Stap 7 – Pas de installatie toe op Steam
+
+1. Controleer onder **Steam installation** bij **Steam game** of het pad naar jouw Dirt Town-installatie correct is. Gebruik indien nodig **Browse** om de juiste map te selecteren.
+2. Klik rechtsonder op **Apply to Steam**. Alleen importeren is niet voldoende.
+3. Wacht tot het toepassen voltooid is en controleer onder **Status** en **Deployment Log** het resultaat.
+
+De status kan per gameversie verschillen. De onderstaande schermafbeelding is een voorbeeld van de SimDistrict-installatie. Hier staan onder andere `Host installed` en `dt_chainload_version.dll · Preserved · Configured`. De melding `Runtime activation unverified` betekent dat activering in de draaiende game nog niet is bevestigd. Bij een afwijkend buildnummer controleer je de compatibiliteit op de oorspronkelijke modpagina's voordat je verdergaat. Forceer geen installatie op een niet-ondersteunde build.
+
+![Voorbeeld van Universal Mod Loader na het importeren en toepassen](images/universal-mod-loader.webp)
+
+In het voorbeeld staat ook een eerder geïmporteerde **Community Mod Loader** in de lijst. Het aantal vermeldingen en de versienummers kunnen daarom afwijken van jouw installatie. Importeer de modloader niet opnieuw alleen om hetzelfde aantal te krijgen.
+
+Voor multiplayer moeten de host en de andere spelers dezelfde gamebuild en compatibele, overeenkomende versies van de optimalisatiemods gebruiken. Ondersteuning voor 9–16 spelers is experimenteel.
+
+Laat het spel gesloten totdat de overige installatiestappen zijn voltooid.
+
 ---
 
 ## Bronnen
@@ -83,6 +123,8 @@ Laat het spel gesloten totdat de overige installatiestappen zijn voltooid.
 - [Dirt Town Mod Loader – originele Nexus-pagina](https://www.nexusmods.com/dirttown/mods/87)
 - [Universal Mod Loader – originele Nexus-pagina](https://www.nexusmods.com/dirttown/mods/77)
 - [Universal / Native Mod Loader – chainload-documentatie](https://github.com/RaresKeY/dirt-town-mods#chainloading-other-versiondll-modloaders--mods)
+- [Dirt Town Core Optimizations](https://www.nexusmods.com/dirttown/mods/96)
+- [Dirt Town Multiplayer Optimizations](https://www.nexusmods.com/dirttown/mods/97)
 
 ## Steam Workshop
 
