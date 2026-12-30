@@ -178,6 +178,39 @@ The optimization mods reduce CPU and GPU overhead. Actual performance depends on
 
 Good luck and enjoy the SimDistrict mod collection!
 
+## Using additional mods
+
+After completing the base installation, you can build your own mod collection or use the SimDistrict mods. If you do not have a Nexus Mods account yet, create a free account at [Nexus Mods](https://www.nexusmods.com/).
+
+Open the main Dirt Town installation folder and then the `mods` folder. Download the mods you want from the [Nexus Mods list](NEXUS-MODS.md) or find your own. Place mods intended for this folder in `Dirt Town/mods/`, following each author's instructions. Some mods should remain ZIP archives, while others need to be extracted or follow separate instructions.
+
+Install Steam Workshop mods separately through Steam. Keep in mind that game updates can change mod compatibility.
+
+## Extra tip – More money without mods (optional)
+
+Would you rather work on large construction projects without constantly worrying about the economy? You can manually change your own balance without installing an extra mod or program. This is a form of cheating and is entirely optional.
+
+1. Close Dirt Town completely.
+2. Press **Windows + R**.
+3. Enter `%APPDATA%\Dirt Town` and press Enter.
+4. Open the folder containing your numeric account ID.
+5. Open the `player` folder.
+6. Locate `owned.toml` (it may appear as `owned` if file extensions are hidden) and make a backup.
+7. Open the original file in Notepad.
+8. Locate the `credits` setting. In the SimDistrict installation it is on line 5, but the line number may differ. Replace only the amount after the equals sign, for example:
+
+   ```toml
+   credits = 100000000
+   ```
+
+9. Save the file with **Ctrl+S** and restart Dirt Town.
+
+This example sets your balance to $100,000,000. Do not use thousands separators. Use a period for decimals.
+
+**Note:** this changes your existing player-profile balance, not just the balance of a single playable world. Use it at your own discretion for personal sandbox gameplay. In multiplayer, respect the agreements you have with other players.
+
+The SimDistrict maintainer has confirmed this method and the `credits` field in their own installation. See also the [Steam Community discussion about changing your balance](https://steamcommunity.com/app/5275590/discussions/0/568179071588162939/).
+
 ---
 
 ## References

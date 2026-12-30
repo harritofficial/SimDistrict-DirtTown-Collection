@@ -178,6 +178,39 @@ De optimalisaties verminderen de belasting van de CPU en GPU. De werkelijke pres
 
 Veel succes en plezier met de SimDistrict-modcollectie!
 
+## Aanvullende mods gebruiken
+
+Na de basisinstallatie kun je je eigen modcollectie samenstellen of de mods van SimDistrict gebruiken. Heb je nog geen Nexus Mods-account? Maak dan eerst een gratis account aan op [Nexus Mods](https://www.nexusmods.com/).
+
+Open de hoofdmap van Dirt Town en vervolgens de map `mods`. Download de gewenste mods uit de [Nexus Mods-lijst](NEXUS-MODS.md) of zoek zelf naar andere mods. Plaats de mods die voor deze modmap bedoeld zijn volgens de instructies van de maker in `Dirt Town/mods/`. Sommige mods moeten als ZIP-bestand blijven staan, andere moeten worden uitgepakt of hebben aparte instructies.
+
+Steam Workshop-mods installeer je afzonderlijk via Steam. Houd er rekening mee dat game-updates de compatibiliteit van mods kunnen veranderen.
+
+## Extra tip – Meer geld zonder mods (optioneel)
+
+Wil je grote bouwprojecten uitvoeren zonder je voortdurend zorgen te maken over de economie? Je kunt je eigen saldo handmatig aanpassen, zonder een extra mod of programma. Dit is een vorm van cheaten en is geheel optioneel.
+
+1. Sluit Dirt Town volledig af.
+2. Druk op **Windows + R**.
+3. Typ `%APPDATA%\Dirt Town` en druk op Enter.
+4. Open de map met jouw numerieke accountnummer.
+5. Open de map `player`.
+6. Zoek `owned.toml` (mogelijk weergegeven als `owned` wanneer bestandsextensies verborgen zijn) en maak een reservekopie.
+7. Open het originele bestand met Kladblok.
+8. Zoek de instelling `credits`. In de SimDistrict-installatie staat deze op regel 5, maar het regelnummer kan verschillen. Vervang uitsluitend het bedrag achter het gelijkteken, bijvoorbeeld:
+
+   ```toml
+   credits = 100000000
+   ```
+
+9. Sla het bestand op met **Ctrl+S** en start Dirt Town opnieuw.
+
+Dit voorbeeld stelt het saldo in op $100.000.000. Gebruik geen duizendtalscheidingstekens. Voor decimalen gebruik je een punt.
+
+**Let op:** dit wijzigt het bestaande saldo van je spelersprofiel, niet alleen dat van één speelwereld. Gebruik dit naar eigen voorkeur voor je eigen sandboxgameplay. Houd bij multiplayer rekening met de afspraken met andere spelers.
+
+Deze methode en het veld `credits` zijn door de beheerder van SimDistrict in zijn eigen installatie bevestigd. Zie ook de [Steam Community-discussie over het aanpassen van het saldo](https://steamcommunity.com/app/5275590/discussions/0/568179071588162939/).
+
 ---
 
 ## Bronnen
