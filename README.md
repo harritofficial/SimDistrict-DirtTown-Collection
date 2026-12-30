@@ -8,7 +8,7 @@ This repository is intended to provide a central reference for the mods used by 
 
 ## Existing collections
 
-- [Nexus Mods Collection](https://www.nexusmods.com/games/dirttown/collections/dqmofs/revisions/3)
+- [Nexus Mods Collection](NEXUS-MODS.md)
 - [Steam Workshop Collection](https://steamcommunity.com/sharedfiles/filedetails/?id=3861451434)
 
 ## Mod lists and installation guides
