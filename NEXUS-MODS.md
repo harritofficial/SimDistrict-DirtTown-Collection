@@ -2,7 +2,7 @@
 
 [Back to overview](README.md) · [Installation guide](INSTALLATION.md)
 
-**20 unique mods** identified from the SimDistrict collection list and the local mod-folder inventory (30 December 2026). Download from the original mod pages below. The local package names are a reference to the current setup, not universal installation instructions. Installed versions and runtime compatibility have not yet been verified individually.
+**19 unique mods** identified from the SimDistrict collection list and the local mod-folder inventory (30 December 2026). Download from the original mod pages below. The local package names are a reference to the current setup, not universal installation instructions. Installed versions and runtime compatibility have not yet been verified individually.
 
 ## Mod loader
 
@@ -22,7 +22,6 @@
 | [CZ Road Marking](https://www.nexusmods.com/dirttown/mods/302) | cz9085 | `CZRoadMarking.zip` |
 | [CZ Site Build - Place Your Own Models](https://www.nexusmods.com/dirttown/mods/550) | cz9085 | `CZSiteBuild.zip` |
 | [DirtEdit](https://www.nexusmods.com/dirttown/mods/623) | OkayThereBud306 | `DirtEdit.zip` |
-| [Dirt Town Pipes (BETA)](https://www.nexusmods.com/dirttown/mods/538) | Medi0cr33 | `DirtTownPipes.zip` |
 | [Foreman - Earthworks Toolkit](https://www.nexusmods.com/dirttown/mods/442) | vanbushi | `foreman/` |
 | [HeavyWorks](https://www.nexusmods.com/dirttown/mods/139) | L3irbag0 | `heavyworks/` |
 | [KAM Asphalt - Real Asphalt Material](https://www.nexusmods.com/dirttown/mods/786) | KamargoJP | `asfalto_macio/` |
@@ -37,7 +36,6 @@
 ## Inventory notes
 
 - `Bert Retaining Blocks.zip` corresponds to Updated Retaining Wall Mod; it is listed once.
-- Dirt Town Pipes includes pipe coupling functionality. The separate `DirtTownPipeCouplings/` folder needs inspection to determine whether it is a component or an older installation; it is not counted as a separate confirmed mod.
 - `captures/` could not be matched to a separate published Nexus mod from its folder name alone. It remains pending identification.
 - Cache folders, logs, README files and symbolic links are not counted as mods.
 - The dash in the author / uploader column indicates an unverified name.
